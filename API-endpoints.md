@@ -23,6 +23,65 @@ query SnowdogMenusExample {
 }
 ```
 
+The `identifiers` argument is optional, so it's possible to retrieve a list of all active menus if the argument is omitted:
+```graphql
+query SnowdogMenusExample {
+  snowdogMenus {
+    items {
+      menu_id
+      identifier
+      title
+      css_class
+      creation_time
+      update_time
+    }
+  }
+}
+```
+
+The menus can also be optionally extended by adding the node trees to them:
+```graphql
+query SnowdogMenusExample {
+  snowdogMenus(identifiers: ["foo", "bar"]) {
+    items {
+      menu_id
+      identifier
+      title
+      css_class
+      creation_time
+      update_time
+      nodes {
+        items {
+          node_id
+          menu_id
+          type
+          classes
+          parent_id              # Parent node ID
+          position
+          level
+          title
+          node_template
+          submenu_template
+          creation_time
+          update_time
+          additional_data
+          ... on SnowdogMenuNodeContentFieldInterface {
+            content
+          }
+          ... on SnowdogMenuNodeImageFieldInterface {
+            image
+            image_alt_text
+          }
+          ... on SnowdogMenuCustomUrlNode {
+            target                 # (false for "_self", true for "_blank")
+          }
+        }
+      }
+    }
+  }
+}
+```
+
 ### `snowdogMenuNodes`
 Returns a list of active menu nodes filtered by the menu `identifier` argument.
 
@@ -33,18 +92,26 @@ query SnowdogMenuNodesExample {
       node_id
       menu_id
       type
-      content
       classes
       parent_id              # Parent node ID
       position
       level
       title
-      target                 # (0 for "_self", 1 for "_blank")
-      image
-      image_alt_text
+      node_template
+      submenu_template
       creation_time
       update_time
       additional_data
+      ... on SnowdogMenuNodeContentFieldInterface {
+        content
+      }
+      ... on SnowdogMenuNodeImageFieldInterface {
+        image
+        image_alt_text
+      }
+      ... on SnowdogMenuCustomUrlNode {
+        target                 # (false for "_self", true for "_blank")
+      }
     }
   }
 }
