@@ -1,0 +1,1 @@
+* `snowdog-menu:validate-nodes` will detect any invalid node for each menu and will allow removing them through CLI after the check
