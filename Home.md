@@ -3,3 +3,4 @@
 * [Adding new types of nodes](Adding-new-types-of-nodes)
 * [Nodes custom templates](Nodes-custom-templates)
 * [API endpoints](API-endpoints)
+* [Available commands](Available-commands)
