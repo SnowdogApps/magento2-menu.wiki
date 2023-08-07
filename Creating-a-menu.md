@@ -46,5 +46,5 @@ To edit a  node click the pencil icon. It will display node settings below.
 * **Enabled:** Determines whether or not the node will appear in the menu.
 * **Node Type:** Sets the type of node to one of the types previously described. 
 * **Additional Type Options:** Depend on the type selected above.
-* **Templates:** This option is active when there are multiple templates in theme for a specific node type or submenu. It gives control over the look of the node on frontend.
+* **Templates:** Template selectors are active when there are multiple templates in theme for a specific node type or submenu.
 ## 4. Click "Save"
