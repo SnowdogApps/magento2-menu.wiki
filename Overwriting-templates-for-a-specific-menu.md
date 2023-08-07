@@ -1,4 +1,4 @@
-This feature allows you to customize menu templates for a specific menu. To do it, the folder structure should look like this:
+This feature allows you to customize menu templates for a specific menu. To do it, the folder structure for `Snowdog_Menu` inside your theme should look like this:
 
 ```
 Snowdog_Menu
