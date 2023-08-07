@@ -4,6 +4,6 @@
 * [List of node types](Available-node-types)
 * [API endpoints](API-endpoints)
 * Customization
-  * [Overwriting templates per menu ID](Overwriting-templates-per-menu-ID)
+  * [Overwriting templates for a specific menu](Overwriting-templates-for-a-specific-menu)
   * [Nodes custom templates](Nodes-custom-templates)
   * [Adding new types of nodes](Adding-new-types-of-nodes)
