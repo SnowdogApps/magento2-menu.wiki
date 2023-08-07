@@ -1,3 +1,5 @@
+## User Guide
+* [Creating a menu](Creating-a-menu)
 ## Documentation
 * [Setup](Setup)
 * [Commands](Available-commands)
