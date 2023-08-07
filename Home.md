@@ -1,7 +1,1 @@
-* [Setup](Setup)
-* [Available node types](Available-node-types)
-* [Overwriting templates per menu ID](Overwriting-templates-per-menu-ID)
-* [Adding new types of nodes](Adding-new-types-of-nodes)
-* [Nodes custom templates](Nodes-custom-templates)
-* [API endpoints](API-endpoints)
-* [Available commands](Available-commands)
+## Magento 2 Menu by Snowdog Wiki
