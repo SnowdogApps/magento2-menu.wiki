@@ -15,12 +15,36 @@
 ## 3. Set up nodes
 Nodes are the building blocks of menu. 
 
-### Node types:
+### Types of nodes
 * **Category:** Adds a link to a selected category from your catalog tree.
 * **Product:** Adds a link to a product.
 * **CMS Page Link:** Adds a link to a selected page from CONTENT -> pages.
 * **CMS Blocks:** Adds content of a selected block from CONTENT -> blocks.
 * **Custom Url:** Adds a link to any internal or external page. You can select whether or not the page will open in a new browser tab.
-* **Wrapper:** Adds a wrapper element without any content. It's useful for grouping nodes together, creating nested menu structures, and styling.
+* **Wrapper:** Adds a wrapper element without any content. It's useful for grouping nodes together, creating nested lists structure, and styling.
 
+### Ways to add nodes
+There are multiple ways of adding nodes to menu.
+#### Import from Categories
+![Screenshot 2023-08-07 at 17 45 54](https://github.com/SnowdogApps/magento2-menu/assets/49198312/5a7614c4-ec4b-4aa3-b24f-5d56db87af3e)
+This feature can help you kick-start a new menu based on categories in your catalog tree. It will add categories from your whole catalog or a selected part as nodes to the menu, properly nesting them.
+
+**Warning!** The import will wipe out all your pre-existing node in the menu.
+
+#### Use "+" button
+![Screenshot 2023-08-07 at 17 53 46](https://github.com/SnowdogApps/magento2-menu/assets/49198312/fe4c9a17-323e-4459-b40f-03bb1b0e77c6)
+This will add a node inside the node you clicked.
+
+
+### Changing nodes' position
+You can drag a node and drop it to a different position.
+
+### Editing a node
+To edit a  node click the pencil icon. It will display node settings below.
+![Screenshot 2023-08-07 at 18 01 27](https://github.com/SnowdogApps/magento2-menu/assets/49198312/dc791de9-9ea0-4299-b250-668332aa7425)
+
+* **Enabled:** Determines whether or not the node will appear in the menu.
+* **Node Type:** Sets the type of node to one of the types previously described. 
+* **Additional Type Options:** Depend on the type selected above.
+* **Templates:** This option is active when there are multiple templates in theme for a specific node type or submenu. It gives control over the look of the node on frontend.
 ## 4. Click "Save"
