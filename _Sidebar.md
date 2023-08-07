@@ -1,3 +1,4 @@
+## Documentation
 * [Setup](Setup)
 * [Commands](Available-commands)
 * [List of node types](Available-node-types)
