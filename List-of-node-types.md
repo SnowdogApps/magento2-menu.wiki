@@ -1,7 +1,0 @@
-- `wrapper`
-- `category`
-- `category_child`
-- `product`
-- `cms_page`
-- `cms_block`
-- `custom_url`
