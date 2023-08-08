@@ -60,7 +60,7 @@ To edit a  node click the pencil icon. It will display node settings below.
   * **Node template** is applied to the node.
   * **Submenu template** is applied to the child nodes of a node.
 
-## 5. Click "Save"
+## 5. Click the "Save" button
 
 ## 6. Add the menu to your theme 
-Learn more [here](../Setup)
+Learn more [here](../Setup).
