@@ -3,7 +3,7 @@
 ## Documentation
 * [Setup](Setup)
 * [Commands](Available-commands)
-* [List of node types](Available-node-types)
+* [List of node types](List-of-node-types)
 * [API endpoints](API-endpoints)
 * Customization
   * [Overwriting templates for a specific menu](Overwriting-templates-for-a-specific-menu)
