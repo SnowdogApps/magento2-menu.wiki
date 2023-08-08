@@ -3,7 +3,7 @@ This feature allows you to customize menu templates for a specific menu. To do i
 ```
 Snowdog_Menu
   └─ templates
-    └─ menu-id
+    └─ {menu_identifier}
       │- menu
       │  │- node_type
       │  │  │- category.phtml
@@ -12,6 +12,6 @@ Snowdog_Menu
       └─ menu.phtml
 ```
 
-Replace `menu-id` with the `id` of the menu. 
+* `{menu_identifier}`: the identifier that you enter when you create a menu in admin. 
 
 Please note that you don't need to overwrite all menu templates. You can overwrite only the ones you want to customize.
