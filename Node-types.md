@@ -6,4 +6,4 @@
 * **Custom Url (`custom_url`):** Adds a link to any internal or external page. You can select whether or not the page will open in a new browser tab.
   
   **Tip!** Leave "Custom URL" field empty to add text without a link. 
-* **Wrapper (`wrapper`):** Adds a wrapper element without any content. It's useful for grouping nodes together, creating nested lists structure, and styling.
+* **Wrapper (`wrapper`):** Adds a wrapper element without any content. It's useful for grouping nodes together, creating submenus, and styling.
