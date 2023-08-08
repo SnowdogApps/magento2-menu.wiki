@@ -35,7 +35,7 @@ This feature can help you kick-start a new menu based on categories in your cata
 
 #### 2. Use "+" button
 ![Screenshot 2023-08-07 at 17 53 46](https://github.com/SnowdogApps/magento2-menu/assets/49198312/fe4c9a17-323e-4459-b40f-03bb1b0e77c6)
-This will add a node inside the node you clicked.
+This will add a node inside the node you clicked. Nodes inside another node create a submenu. 
 
 ### Changing nodes' position
 You can drag a node and drop it to a different position.
@@ -47,5 +47,5 @@ To edit a  node click the pencil icon. It will display node settings below.
 * **Enabled:** Determines whether or not the node will appear in the menu.
 * **Node Type:** Sets the type of node to one of the types previously described. 
 * **Additional Type Options:** Depend on the type selected above.
-* **Templates:** Template selectors are active when there are multiple templates in theme for a specific node type or submenu.
+* **Templates:** Template selectors are active when there are multiple templates in theme for a specific node type or submenu. By default, there's one template for every node type and submenu so the selectors are disabled. 
 ## 4. Click "Save"
