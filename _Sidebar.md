@@ -8,5 +8,5 @@
 * [API endpoints](API-endpoints)
 * Customization
   * [Overwriting templates for a specific menu](Overwriting-templates-for-a-specific-menu)
-  * [Nodes custom templates](Nodes-custom-templates)
+  * [Adding more template options for a node type or submenu](Adding-more-template-options-for-a-node-type-or-submenu)
   * [Adding new types of nodes](Adding-new-types-of-nodes)
