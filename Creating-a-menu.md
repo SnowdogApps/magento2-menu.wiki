@@ -1,4 +1,4 @@
-## 1. In admin click CONTENT -> Menus -> Create new menu
+## 1. In admin click Content -> Menus -> Create new menu
 
 ![Screenshot 2023-08-07 at 15 59 07](https://github.com/SnowdogApps/magento2-menu/assets/49198312/6e381b25-a89b-4a4d-acff-c613c2edbf0a)
 ![Screenshot 2023-08-07 at 16 04 42](https://github.com/SnowdogApps/magento2-menu/assets/49198312/d8177c83-9684-47f8-ae67-188dba99346b)
