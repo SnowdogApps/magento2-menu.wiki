@@ -14,5 +14,5 @@ Snowdog_Menu
 ```
 
 * `{menu_identifier}`: the identifier that you enter when you create a menu in admin. This directory is optional. If you add it, then templates will be only available for the specific menu. Otherwise, you'll be able to select them for any menu.
-* `{custom_template_directory}`: name of a node type (check [node types](../Node-types)) or `sub_menu`.
+* `{custom_template_directory}`: name of a node type (check [node types](Node-types)) or `sub_menu`.
 * `{custom_template}.phtml`: custom template. The name of the file will be used inside the template selector in admin. Use a different name than the node type name/`sub_menu`. You can add multiple templates.
