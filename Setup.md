@@ -20,7 +20,7 @@ We don't provide CSS for menu templates. You can either add custom CSS os use th
 - [Victor Seager's Luma theme support](https://github.com/vseager/magento2-snowdog-menu-luma)
 
 ## Creating menu and displating it on frontend 
-1. Create a new menu in the admin area `Content > Elements > Menus`.
+1. [Create a new menu](../Creating-a-menu)
 2. Add the created menu to a layout (for example: `Magento_Theme/layout/default.xml`):
   ```xml
   <block
