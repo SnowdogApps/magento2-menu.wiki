@@ -19,7 +19,7 @@ We don't provide CSS for menu templates. You can either add custom CSS os use th
 - [RedChamps Luma theme support](https://github.com/redchamps/snowdog-menu-luma-support)
 - [Victor Seager's Luma theme support](https://github.com/vseager/magento2-snowdog-menu-luma)
 
-## Creating menu and displating it on frontend 
+## Creating menu and displaying it on frontend 
 1. [Create a new menu](../Creating-a-menu)
 2. Add the created menu to a layout (for example: `Magento_Theme/layout/default.xml`):
   ```xml
@@ -34,10 +34,10 @@ We don't provide CSS for menu templates. You can either add custom CSS os use th
       </arguments>
   </block>
   ```
-  * Position it inside another block (parent).
   * Replace:
     * `block-name` with a descriptive name
-    * `menu-id` with the `id` of the menu.
+    * `menu-id` with the identifier of the menu.
+  * Position the block inside another block (parent).
 
 3. Render the menu inside the parent block template:
 ```php
