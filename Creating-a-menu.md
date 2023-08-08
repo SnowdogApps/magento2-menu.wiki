@@ -13,17 +13,7 @@
 ![Screenshot 2023-08-07 at 16 13 54](https://github.com/SnowdogApps/magento2-menu/assets/49198312/fdaee9d7-984a-446e-a164-353d76120e60)
 
 ## 3. Set up nodes
-Nodes are the building blocks of menu. 
-
-### Types of nodes
-* **Category:** Adds a link to a selected category from your catalog tree.
-* **Product:** Adds a link to a product.
-* **CMS Page Link:** Adds a link to a selected page from CONTENT -> pages.
-* **CMS Blocks:** Adds content of a selected block from CONTENT -> blocks.
-* **Custom Url:** Adds a link to any internal or external page. You can select whether or not the page will open in a new browser tab.
-  
-  **Tip!** Leave "Custom URL" field empty to add text without a link. 
-* **Wrapper:** Adds a wrapper element without any content. It's useful for grouping nodes together, creating nested lists structure, and styling.
+Nodes are the building blocks of menu. There are many different types of nodes to choose from. To learn about them, check [this page](../Node-types)
 
 ### Ways to add nodes
 There are multiple ways of adding nodes to menu.
