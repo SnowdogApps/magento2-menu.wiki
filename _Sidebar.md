@@ -7,6 +7,7 @@
 * [Commands](Available-commands)
 * [API endpoints](API-endpoints)
 * Customization
+  * [Overwriting templates](Overriding-templates)
   * [Overwriting templates for a specific menu](Overwriting-templates-for-a-specific-menu)
   * [Adding more template options for a node type or submenu](Adding-more-template-options-for-a-node-type-or-submenu)
   * [Adding new types of nodes](Adding-new-types-of-nodes)
