@@ -63,4 +63,4 @@ To edit a  node click the pencil icon. It will display node settings below.
 ## 5. Click "Save"
 
 ## 6. Add the menu to your theme 
-Learn more [here](../Setup#creating-menu-and-displating-it-on-frontend)
+Learn more [here](../Setup)
