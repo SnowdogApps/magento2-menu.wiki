@@ -1,6 +1,7 @@
 ## User Guide
 * [Creating a menu](Creating-a-menu)
 * [Node types](Node-types)
+* [Importing, exporting and duplicating menus](Importing,-exporting-and-duplicating-menus)
 ## Documentation
 * [Setup](Setup)
 * [Commands](Available-commands)
