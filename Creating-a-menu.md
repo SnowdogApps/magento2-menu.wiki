@@ -17,7 +17,7 @@
 * **Store View:** This is helpful when you have multiple store views for example for different languages and you want to create different menus for each. 
 
 ## 4. Set up nodes
-Nodes are the building blocks of menu. There are many different types of nodes to choose from. To learn about them, check [this page](../Node-types).
+Nodes are the building blocks of menu. There are many different types of nodes to choose from. To learn about them, check [this page](Node-types).
 
 ### Ways to add nodes
 There are multiple ways of adding nodes to menu.
@@ -63,4 +63,4 @@ To edit a  node click the pencil icon. It will display node settings below.
 ## 5. Click the "Save" button
 
 ## 6. Add the menu to your theme 
-Learn more [here](../Setup#creating-menu-and-displaying-it-on-frontend).
+Learn more [here](Setup#creating-menu-and-displaying-it-on-frontend).
