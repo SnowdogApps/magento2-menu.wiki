@@ -14,32 +14,32 @@ bin/magento setup:upgrade
 
 ## Menu setup for Hyvä
 
-Demo: [menu-hyva.snowdog.dev](https://menu-hyva.snowdog.dev/)
+**Demo:** [menu-hyva.snowdog.dev](https://menu-hyva.snowdog.dev/)
 
-Requirements: Hyvä Theme version `1.3.0` or later
+**Requirements:** Hyvä Theme version `1.3.0` or later
 
-We provide 3 ready to use menus:
+### We provide 3 ready to use menus
 * Top menu mobile
 * Top menu desktop
 * Footer
 
-To display menus on frontend, you need to create them in admin:
-1. Go to Content -> Menus
-2. Create menus. There are 2 ways to do this:
-    1. [Import menus](Importing,-exporting-and-duplicating-menus) located in `imports` directory, then adjust them to your needs. The menus were created using Magento Sample Data.
-    2. [Create new menus](Creating-a-menu) with `identifier`:
-        1. `hyva-topmenu-desktop`
-        2. `hyva-topmenu-mobile`
-        3. `hyva-menu-footer`
+### To display menus on frontend
+You need to create them in admin. There are 2 ways to do this:
+1. [Import menus](Importing,-exporting-and-duplicating-menus) located in `imports` directory, then adjust them to your needs. The menus were created using Magento Sample Data.
+2. [Create new menus](Creating-a-menu) with `identifier`:
+    1. `hyva-topmenu-desktop`
+    2. `hyva-topmenu-mobile`
+    3. `hyva-menu-footer`
 
 ## Menu setup for standard Magento
 
+### Important note about styling
 We don't provide CSS for menu templates for standard Magento. You can either add custom CSS or use themes, or extensions built on top of this module:
 - [RedChamps Luma theme support](https://github.com/redchamps/snowdog-menu-luma-support)
 - [Victor Seager's Luma theme support](https://github.com/vseager/magento2-snowdog-menu-luma)
 - [Snowdog Alpaca theme](https://github.com/SnowdogApps/magento2-alpaca-theme)
 
-### Creating a menu and displaying it on frontend 
+### To display a menu on frontend
 1. [Create a new menu](Creating-a-menu)
 2. Add the created menu to a layout (for example: `Magento_Theme/layout/default.xml`):
   ```xml
