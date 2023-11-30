@@ -16,7 +16,10 @@ bin/magento setup:upgrade
 
 **Demo:** [menu-hyva.snowdog.dev](https://menu-hyva.snowdog.dev/)
 
-**Requirements:** Hyvä Theme version `1.3.0` or later
+### Requirements
+
+* Snowdog Menu version `2.24.0` or later
+* Hyvä Theme version `1.3.0` or later
 
 ### We provide 3 ready to use menus
 * Top menu mobile
