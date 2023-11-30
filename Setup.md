@@ -12,14 +12,34 @@ Run the following magento command:
 bin/magento setup:upgrade
 ```
 
-## Important note about styling
-We don't provide CSS for menu templates. You can either add custom CSS os use themes, or extensions built on top of this module:
-- [Hyvä Themes](https://gitlab.hyva.io/hyva-themes/hyva-compat/magento2-snowdog-menu)
-- [Snowdog Alpaca theme](https://github.com/SnowdogApps/magento2-alpaca-theme)
+## Menu setup for Hyvä
+
+Demo: [menu-hyva.snowdog.dev](https://menu-hyva.snowdog.dev/)
+
+Requirements: Hyvä Theme version `1.3.0` or later
+
+We provide 3 ready to use menus:
+* Top menu mobile
+* Top menu desktop
+* Footer
+
+To display menus on frontend, you need to create them in admin:
+1. Go to Content -> Menus
+2. Create menus. There are 2 ways to do this:
+    1. [Import menus](Importing,-exporting-and-duplicating-menus) located in `imports` directory, then adjust them to your needs. The menus were created using Magento Sample Data.
+    2. [Create new menus](Creating-a-menu) with `identifier`:
+        1. `hyva-topmenu-desktop`
+        2. `hyva-topmenu-mobile`
+        3. `hyva-menu-footer`
+
+## Menu setup for standard Magento
+
+We don't provide CSS for menu templates for standard Magento. You can either add custom CSS or use themes, or extensions built on top of this module:
 - [RedChamps Luma theme support](https://github.com/redchamps/snowdog-menu-luma-support)
 - [Victor Seager's Luma theme support](https://github.com/vseager/magento2-snowdog-menu-luma)
+- [Snowdog Alpaca theme](https://github.com/SnowdogApps/magento2-alpaca-theme)
 
-## Creating menu and displaying it on frontend 
+### Creating a menu and displaying it on frontend 
 1. [Create a new menu](Creating-a-menu)
 2. Add the created menu to a layout (for example: `Magento_Theme/layout/default.xml`):
   ```xml
