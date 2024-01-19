@@ -23,4 +23,4 @@ To use a 3-level submenu, you need to change "Submenu template" to "3-Level" in 
 ![Screenshot 2024-01-17 at 11 57 56](https://github.com/SnowdogApps/magento2-menu/assets/49198312/a5645bb7-ef5f-437e-8274-b1fd7ac6b036)
 
 
-If you want to have a 3-level submenu as default in your project, copy the content of `view/frontend/templates/hyva-topmenu-desktop/menu/custom/sub_menu/3-level.phtml` to `<your-theme-path>/Snowdog_Menu/templates/hyva-topmenu-desktop/menu/sub_menu.phtml`.
+If you want to have a 3-level submenu as default in your project, copy the content of `view/frontend/templates/hyva-topmenu-desktop/menu/custom/sub_menu/3-level.phtml` to `<your-theme-path>/Snowdog_Menu/templates/hyva-topmenu-desktop/menu/sub_menu.phtml`. This way you won't need to change "Submenu template" settings in admin.
