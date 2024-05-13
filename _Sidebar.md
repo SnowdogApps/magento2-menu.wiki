@@ -2,7 +2,7 @@
 * [Creating a menu](Creating-a-menu)
 * [Node types](Node-types)
 * [Importing, exporting and duplicating menus](Importing,-exporting-and-duplicating-menus)
-* [Changing desktop submenu to 3‐level variant](Changing-desktop-submenu-to-3‐level-variant)
+* [Changing Hyva desktop submenu to 3‐level variant](Changing-desktop-submenu-to-3‐level-variant)
 ## Documentation
 * [Setup](Setup)
 * [Commands](Available-commands)
